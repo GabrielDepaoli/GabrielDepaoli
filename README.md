@@ -19,7 +19,7 @@
 
 ### Sobre
 
-Sou estudante de Engenharia de Software na PUCRS, atualmente no 4º semestre, com previsão de formatura em 2028/2.
+Sou estudante de Engenharia de Software na PUCRS, atualmente no 5º semestre.
 
 Ao longo do curso, tenho o privilégio de passar quatro vezes pela **AGES** (Agência Experimental de Engenharia de Software). Cada passagem corresponde a um nível diferente dentro da agência, e cada nível exige um conjunto próprio de habilidades, ampliando progressivamente a responsabilidade dentro do time.
 
@@ -27,7 +27,6 @@ Já concluí a **AGES I**, onde tive o primeiro contato com um time de desenvolv
 
 - Foco em **front-end e design de interface**, com base sólida em back-end (Java · Spring Boot)
 - Desenvolvo sistemas sob demanda para pequenos negócios, do levantamento de requisitos à entrega
-- Aberto a oportunidades de **estágio em desenvolvimento**
 
 ---
 
